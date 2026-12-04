@@ -56,7 +56,9 @@ To conduct the open circuit and load test on a D.C. shunt generator and to obtai
 
 ## CIRCUIT DIAGRAM
 
+<img width="1600" height="1272" alt="exp2" src="https://github.com/user-attachments/assets/9c9748eb-20f1-4c46-9037-c0511bccc808" />
 
+<img width="1104" height="1442" alt="exp21" src="https://github.com/user-attachments/assets/48ff776d-862b-4d06-a2ee-4ede85670e61" />
 
 
 **Figure 1:** Circuit diagram for OCC and load test of D.C. shunt generator
@@ -68,6 +70,7 @@ Perform the open circuit test and the load test in the Virtual Lab (IIT Roorkee)
 ### A. Open circuit test – simulation
 
 <img width="1287" height="730" alt="Screenshot 2026-11-12 152958" src="https://github.com/user-attachments/assets/83f631de-b096-40ce-93c5-d7d8dcf0beba" />
+<img width="376" height="358" alt="Screenshot 2026-11-12 153040" src="https://github.com/user-attachments/assets/4f05be04-2f7c-4309-9b97-d43c9176b02a" />
 
 
 **Figure 2:** Virtual Lab simulation – open circuit test
@@ -76,6 +79,7 @@ Perform the open circuit test and the load test in the Virtual Lab (IIT Roorkee)
 
 <img width="1505" height="758" alt="Screenshot 2026-11-12 154019" src="https://github.com/user-attachments/assets/9ea038ce-b846-4aa6-96b0-91769998e66a" />
 
+<img width="371" height="400" alt="Screenshot 2026-11-12 154037" src="https://github.com/user-attachments/assets/8fcdf58d-6abf-4893-9664-d1177b855212" />
 
 **Figure 3:** Virtual Lab simulation – load test
 
@@ -117,13 +121,14 @@ Eg – generated EMF (V); VL – terminal (load) voltage (V); Ia – armature cu
 
 ### A. Open circuit characteristics (If vs Eg)
 
-*[ Paste / draw the OCC graph here ]*
+<img width="742" height="352" alt="Screenshot 2026-11-12 153110" src="https://github.com/user-attachments/assets/1dbb9cdf-2b4b-4d1f-b1bf-1ba7cd14af22" />
+
 
 **Figure 4:** Open circuit characteristics
 
 ### B. Load characteristics (IL vs VL)
 
-*[ Paste / draw the load characteristics graph here ]*
+<img width="1627" height="505" alt="Screenshot 2026-11-12 154056" src="https://github.com/user-attachments/assets/e01bc407-94fd-4db0-9b8a-8e1c5fdf9dc5" />
 
 **Figure 5:** Load characteristics
 
